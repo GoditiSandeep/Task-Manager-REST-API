@@ -1,3 +1,43 @@
+Task Manager REST API
+
+A full-stack Task Management application built using React, TypeScript, Flask, and PostgreSQL.
+
+🚀 Live Demo
+
+Live Application: https://frontend-sigma-six-23.vercel.app/
+
+GitHub Repository: https://github.com/GoditiSandeep/Task-Manager-REST-API
+
+✨ Features
+
+- User Registration and Login
+- JWT Authentication
+- Create, Read, Update and Delete Tasks
+- Mark Tasks as Completed
+- PostgreSQL Database Integration
+- Persistent Task Storage
+- Responsive User Interface
+
+🛠️ Tech Stack
+
+- Frontend: React, TypeScript, Vite
+- Backend: Python, Flask
+- Database: PostgreSQL
+- Authentication: JWT
+- Deployment: Vercel and Render
+
+🌐 Deployment
+
+- Frontend: Vercel
+- Backend: Render
+- Database: PostgreSQL
+
+👨‍💻 Developer
+
+Godithi Kiran Sri Sai Sandeep
+
+
+
 # TASK MANAGER REST API
 
 > Advanced Full-Stack AI-Powered Task Management Platform built with **Flask**, **PostgreSQL / SQLite**, **JWT**, **React**, **TypeScript**, **Tailwind CSS**, **Framer Motion**, and **Recharts**.
